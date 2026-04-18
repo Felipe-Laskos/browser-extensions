@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "Block Youtube Music",
+    "version": "0.0.1",
+    "description": "Minha primeira extensão",
+    "content_scripts": [
+        {
+            "matches": ["*://music.youtube.com/*"],
+            "css": ["page-blocker.css"],
+            "js": ["content.js"],
+            "run_at": "document_start"
+        }
+    ]
+}
