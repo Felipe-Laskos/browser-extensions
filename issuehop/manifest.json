@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "IssueHop",
+    "version": "0.1.0",
+    "description": "Duas flechinhas no Linear para andar entre as issues pelo número",
+    "permissions": ["storage"],
+    "content_scripts": [
+        {
+            "matches": ["https://linear.app/*"],
+            "js": ["content.js"],
+            "run_at": "document_idle"
+        }
+    ]
+}
